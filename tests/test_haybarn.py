@@ -69,7 +69,7 @@ def test_sql_example_in_haybarn(anonymous_url: str) -> None:
     """``haybarn < examples/query.sql`` returns the documented results through adbc_scanner."""
     assert HAYBARN is not None
     completed = subprocess.run(
-        [HAYBARN, "-json"],
+        [HAYBARN, "-no-agent", "-json"],
         input=EXAMPLE.read_text().replace("http://127.0.0.1:8080", anonymous_url),
         env={**os.environ, "GRAINLIFT_DRIVER": str(Path(os.environ["GRAINLIFT_DRIVER"]).resolve(strict=True))},
         capture_output=True,
@@ -78,7 +78,8 @@ def test_sql_example_in_haybarn(anonymous_url: str) -> None:
         check=False,
     )
     assert completed.returncode == 0, completed.stderr
-    hello, numbers, running_total, disconnected = results(completed.stdout)
+    created_secret, hello, numbers, running_total = results(completed.stdout)
+    assert created_secret == [{"Success": True}]
     assert hello == [{"message": "Hello, world!"}]
     assert numbers == [{"numbers": 100000, "total": "4999950000"}]  # HUGEINT sums are emitted as strings.
     assert running_total == [
@@ -86,4 +87,3 @@ def test_sql_example_in_haybarn(anonymous_url: str) -> None:
         {"number": 2498, "total": 3121251},
         {"number": 2497, "total": 3118753},
     ]
-    assert list(disconnected[0].values()) == [True]

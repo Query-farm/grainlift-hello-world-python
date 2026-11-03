@@ -55,7 +55,7 @@ dev = [
     "mypy>=1.15",
     "pyarrow-stubs",
     "adbc-driver-manager>=1.7",
-    "haybarn-cli>=1.5.5rc1",
+    "haybarn-cli==2.0.0rc11",
 ]
 
 

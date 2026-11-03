@@ -283,7 +283,7 @@ requires-dist = [{ name = "grainlift", extras = ["granian"], specifier = ">=0.3.
 [package.metadata.requires-dev]
 dev = [
     { name = "adbc-driver-manager", specifier = ">=1.7" },
-    { name = "haybarn-cli", specifier = ">=1.5.5rc1" },
+    { name = "haybarn-cli", specifier = "==2.0.0rc11" },
     { name = "mypy", specifier = ">=1.15" },
     { name = "pyarrow-stubs" },
     { name = "pytest", specifier = ">=8" },
@@ -362,16 +362,15 @@ wheels = [
 
 [[package]]
 name = "haybarn-cli"
-version = "1.5.5rc1"
+version = "2.0.0rc11"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/61/ae/2c8ab34fcb0355a60c15f4d2f76462ce11ebb9cf548e7aea82b0ad519961/haybarn_cli-1.5.5rc1-py3-none-macosx_11_0_arm64.whl", hash = "sha256:cd46f364493cf81515851984be1ba2810e1c5c326aede4e43f41831a38692be5", size = 17191611, upload-time = "2026-07-29T16:51:10.001Z" },
-    { url = "https://files.pythonhosted.org/packages/69/b3/4969559b28fd86d8fea034699724786748aca49a1e68af455e412eac6142/haybarn_cli-1.5.5rc1-py3-none-macosx_11_0_x86_64.whl", hash = "sha256:5f9c6c5a809cb43882b92b7be321ffd12fb13918ab7490951a8189b31d584793", size = 18956493, upload-time = "2026-07-29T16:51:12.712Z" },
-    { url = "https://files.pythonhosted.org/packages/a8/f8/2baf8337a8c133a967f5abadd898294795324dfe3aecd2713da5ea095e28/haybarn_cli-1.5.5rc1-py3-none-manylinux_2_28_aarch64.whl", hash = "sha256:d6d9e922dea588e525a772d1b5c75240aea981e1386c31dfb6fada64cd764fec", size = 20142570, upload-time = "2026-07-29T16:51:15.655Z" },
-    { url = "https://files.pythonhosted.org/packages/32/94/012f0d62ce118e54e1fc2ff774be5b5c0c1c867d7f0462dae153f7f2779a/haybarn_cli-1.5.5rc1-py3-none-manylinux_2_28_x86_64.whl", hash = "sha256:cbeaad18c0db7b5e8d9aa5fa2541d21bec6516435eed8e173afee2131c092057", size = 22139233, upload-time = "2026-07-29T16:51:18.634Z" },
-    { url = "https://files.pythonhosted.org/packages/25/a9/631e062035cf6a35b83bc64d5a445f73dbd30b027cae0d2eab735e208237/haybarn_cli-1.5.5rc1-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:17a164c8c0a4745b2581446ece6fcd253d440ab35b9f63649bfeb7ef5eeead9b", size = 21756641, upload-time = "2026-07-29T16:51:21.289Z" },
-    { url = "https://files.pythonhosted.org/packages/40/f3/09d335b4bc80285860d4e76bb4270f03b5221ca60e9566d04f64bd649c24/haybarn_cli-1.5.5rc1-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:1e4b889980d14a8c4c460a03741af02a42bea87ae5f4d92a8fa54cb7e23d9418", size = 23394583, upload-time = "2026-07-29T16:51:24.519Z" },
-    { url = "https://files.pythonhosted.org/packages/3e/6b/ce73cfb33dc4bb934471c1903a6a1e1d2b2c3fec49d35e5547ddb8093bf0/haybarn_cli-1.5.5rc1-py3-none-win_amd64.whl", hash = "sha256:3e36fbf57a14ee3a90fcd9ffdf8aa08409d5feaa997ee65ff2e43ea199ce5e7a", size = 10198058, upload-time = "2026-07-29T16:51:27.096Z" },
+    { url = "https://files.pythonhosted.org/packages/5c/92/16d6203f8f0fba26528bb8b20fc27523ec4036ace838fccbf2b21ce4faca/haybarn_cli-2.0.0rc11-py3-none-macosx_11_0_arm64.whl", hash = "sha256:de195faa44a7df17fecb8991d6ea5878c9fa987e13d0e902da47a0f5fadd4f43", size = 18764496, upload-time = "2026-11-02T14:16:50.5Z" },
+    { url = "https://files.pythonhosted.org/packages/3f/06/efc010cb0a0fe9b9b6aafc1697458800c8674d12e44d65871cdf42a4bb97/haybarn_cli-2.0.0rc11-py3-none-manylinux_2_28_aarch64.whl", hash = "sha256:755f944b1d75c72d0074c955223dda0f4931d7983d38a3b6d950f99270f8874e", size = 22286269, upload-time = "2026-11-02T14:16:53.467Z" },
+    { url = "https://files.pythonhosted.org/packages/e7/80/79496caec8af80b763e4d9f5c21ad7bca88c9a16d0f920148646dcef8278/haybarn_cli-2.0.0rc11-py3-none-manylinux_2_28_x86_64.whl", hash = "sha256:052bb0e0e9c50f7e7fbb4efb9987ab44a236808f4f7334d8df849884845a4fb7", size = 24404294, upload-time = "2026-11-02T14:16:55.958Z" },
+    { url = "https://files.pythonhosted.org/packages/08/68/56933b972186b8be65a37e89142aec195f860507279a0c2582f695a2a036/haybarn_cli-2.0.0rc11-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:146501e520ca808e7357399b1cbe368daa453b0cb726f51c917dc60afc8d8f9c", size = 20719738, upload-time = "2026-11-02T14:16:58.271Z" },
+    { url = "https://files.pythonhosted.org/packages/d1/d2/1309c0f379ac262a80af9b1deab7921ecf8c9d849023d9368069959a664e/haybarn_cli-2.0.0rc11-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:40052fdab038030a0218957e8e1f613bff6f9604e7f3c30cc4f8af4c70ad353e", size = 22666443, upload-time = "2026-11-02T14:17:00.984Z" },
+    { url = "https://files.pythonhosted.org/packages/d2/3e/399f0914253006de76ac092b8bdb3ae551ff41c617b85ce2b961eb2589ee/haybarn_cli-2.0.0rc11-py3-none-win_amd64.whl", hash = "sha256:aa4d37a162ddbd2d2662b06e715beec761a2000cd382afdf913bc141d111bef5", size = 21087003, upload-time = "2026-11-02T14:17:03.711Z" },
 ]
 
 [[package]]

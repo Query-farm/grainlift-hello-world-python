@@ -28,9 +28,12 @@ distribution, loads the Grainlift driver through the `adbc_scanner` extension.
 In a second terminal, run [`examples/query.sql`](examples/query.sql):
 
     export GRAINLIFT_DRIVER=$PWD/../grainlift/target/debug/libadbc_driver_grainlift.dylib  # .so on Linux
-    uvx haybarn-cli < examples/query.sql
+    uvx haybarn-cli==2.0.0rc11 < examples/query.sql
 
-The same script runs unchanged in the DuckDB CLI. It prints:
+The example uses Haybarn 2.0's attachment API. For DuckDB 2.0, replace its
+extension setup with `SET allow_extension_repositories = 'allowed';`,
+`INSTALL adbc_scanner FROM query_farm;`, and `LOAD adbc_scanner FROM query_farm;`.
+It prints:
 
     ┌───────────────┐
     │    message    │
