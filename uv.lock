@@ -243,15 +243,15 @@ wheels = [
 
 [[package]]
 name = "grainlift"
-version = "0.3.1"
+version = "0.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyarrow" },
     { name = "vgi-rpc", extra = ["http"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d6/f7/31bb7ccedcf11151dde9bd741e91daf2289a7450064c98f0b915eec5e922/grainlift-0.3.1.tar.gz", hash = "sha256:45d94fa043deac1aa7e0db22e94df5a48cd39c587afa42af2d43b2f5bf266884", size = 117307, upload-time = "2026-10-02T16:08:08.395Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9b/2a/2af5c70cb2ae3c77e09ac8e35046dd23ab39c17f39956163c58e93ba576a/grainlift-0.4.0.tar.gz", hash = "sha256:88b443e1517706055541881639769ef05fea0a28fc66bccd328413f77b17302a", size = 117779, upload-time = "2026-10-07T04:48:19.665Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4c/8d/ec34573607023a3f563cc4705a803b85f18aa73b62325d388c97c5913c92/grainlift-0.3.1-py3-none-any.whl", hash = "sha256:eebf1ebb4c8c725d27b25a6ffafcb5c23d8831a38fcc4a3f81151422144639f0", size = 69855, upload-time = "2026-10-02T16:08:06.845Z" },
+    { url = "https://files.pythonhosted.org/packages/58/51/51c48c5176074c1108dd1349ef7e506ef39a27c543fd474f797a43f2509e/grainlift-0.4.0-py3-none-any.whl", hash = "sha256:70a43787dba574286c4b703f41cf9df063da2ae8434b18dc133d0bc313aa6990", size = 70002, upload-time = "2026-10-07T04:48:18.111Z" },
 ]
 
 [package.optional-dependencies]
@@ -278,7 +278,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "grainlift", extras = ["granian"], specifier = ">=0.3.1" }]
+requires-dist = [{ name = "grainlift", extras = ["granian"], specifier = ">=0.4.0" }]
 
 [package.metadata.requires-dev]
 dev = [

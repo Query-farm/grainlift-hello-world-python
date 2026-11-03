@@ -8,9 +8,10 @@ itself needs no database, SQL engine or downstream driver.
 ## Quickstart
 
 Requires Python 3.13+, [uv](https://docs.astral.sh/uv/) and Rust 1.97+ (to
-build the native Grainlift ADBC driver once).
+build the native Grainlift ADBC driver once). The example uses Grainlift SDK
+0.4.0 or newer and a protocol 0.5 native driver.
 
-    git clone https://github.com/Query-farm/grainlift.git ../grainlift
+    git clone --branch v2.0 https://github.com/Query-farm/grainlift.git ../grainlift
     (cd ../grainlift && cargo build --locked -p adbc-driver-grainlift)
     uv sync --locked
 
