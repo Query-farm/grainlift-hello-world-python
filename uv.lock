@@ -243,15 +243,15 @@ wheels = [
 
 [[package]]
 name = "grainlift"
-version = "0.4.0"
+version = "0.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyarrow" },
     { name = "vgi-rpc", extra = ["http"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9b/2a/2af5c70cb2ae3c77e09ac8e35046dd23ab39c17f39956163c58e93ba576a/grainlift-0.4.0.tar.gz", hash = "sha256:88b443e1517706055541881639769ef05fea0a28fc66bccd328413f77b17302a", size = 117779, upload-time = "2026-10-07T04:48:19.665Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3a/26/15b15439c89840479d35771ac24a6b7978135eedb41da9cf6c7561dd655c/grainlift-0.5.0.tar.gz", hash = "sha256:634e2f07b290f2010a670656ef9f6764bee3807e53f13716fa2a2dc31d261366", size = 119292, upload-time = "2026-11-29T22:13:39.824Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/58/51/51c48c5176074c1108dd1349ef7e506ef39a27c543fd474f797a43f2509e/grainlift-0.4.0-py3-none-any.whl", hash = "sha256:70a43787dba574286c4b703f41cf9df063da2ae8434b18dc133d0bc313aa6990", size = 70002, upload-time = "2026-10-07T04:48:18.111Z" },
+    { url = "https://files.pythonhosted.org/packages/77/08/44a22e0844a86f08afb549213214212672a63db017fc82252b95cdcb9fe5/grainlift-0.5.0-py3-none-any.whl", hash = "sha256:3589d81212520eb5ea384313c18574a2a34cd8c7d4e0d065f6e314c080f00777", size = 70672, upload-time = "2026-11-29T22:13:38.449Z" },
 ]
 
 [package.optional-dependencies]
@@ -278,7 +278,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "grainlift", extras = ["granian"], specifier = ">=0.4.0" }]
+requires-dist = [{ name = "grainlift", extras = ["granian"], specifier = ">=0.5.0" }]
 
 [package.metadata.requires-dev]
 dev = [
@@ -869,7 +869,7 @@ wheels = [
 
 [[package]]
 name = "vgi-rpc"
-version = "0.47.1"
+version = "0.57.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "docstring-parser" },
@@ -877,9 +877,9 @@ dependencies = [
     { name = "pywin32", marker = "sys_platform == 'win32'" },
     { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/66/e9/7509cc8cadf63dec8cd6b9419c75dfae76dea7f76d5430def97c94761f89/vgi_rpc-0.47.1.tar.gz", hash = "sha256:d5c1801c088907693cf937abc7a5e47121a43d92d56517bd32ad4fd96db54850", size = 1505659, upload-time = "2026-09-18T20:51:30.211Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/09/5e/a800682f2be00c03eed834d418a4aaa50cf599e8575f31b8c95fefc71c95/vgi_rpc-0.57.1.tar.gz", hash = "sha256:be1372564614b607ad041597f0d306ea8d68c55fbb923255d30789e4d6333e08", size = 1868071, upload-time = "2026-11-25T02:08:35.644Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2e/a1/b0aea7a28414b6e1b060d7157ddc49e550f7af6b40383e935ec4c9aa610f/vgi_rpc-0.47.1-py3-none-any.whl", hash = "sha256:f0b9884358a6df7cf3c6df04d889045853f0d791d3dc5f6783e5ea28c1e18b54", size = 696128, upload-time = "2026-09-18T20:51:28.143Z" },
+    { url = "https://files.pythonhosted.org/packages/93/d1/63db9582f1cd364d4daade2656832f273ec6b97350535c1a5261b6021211/vgi_rpc-0.57.1-py3-none-any.whl", hash = "sha256:b021bd36df174f94fbf1b9b33d07a2bc90f520ff2a42e8e906bcc7a63eb7f1cc", size = 892551, upload-time = "2026-11-25T02:08:33.107Z" },
 ]
 
 [package.optional-dependencies]
